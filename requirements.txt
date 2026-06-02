@@ -1,0 +1,9 @@
+PyQt6==6.11.0
+pandas
+numpy
+smartapi-python==1.5.5
+pyotp
+websocket-client
+requests
+python-dateutil
+logzero
