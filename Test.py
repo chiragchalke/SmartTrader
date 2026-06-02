@@ -11,3 +11,4 @@ print("SECRET:", secret)
 totp = pyotp.TOTP(secret)
 
 print("CURRENT OTP:", totp.now())
+print("CURRENT OTP:", totp.now())
